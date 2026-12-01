@@ -1,5 +1,5 @@
 catalog:
-  vite-plus: 0.2.8
+  vite-plus: 1.5.1
 
 overrides:
   vite: npm:@voidzero-dev/vite-plus-core@0.2.8
